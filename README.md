@@ -10,7 +10,7 @@
 - 🎯 Working towards becoming a skilled software developer.
 
 ## Technical Skills
-- **Programming:** Java, C, Python, SQL
+- **Programming:** Java, C, Python, SQL, Python
 - **Web Technologies:** HTML, CSS, JSP, Servlets
 - **Database:** MySQL, Oracle
 - **Tools:** NetBeans, VS Code, MySQL Workbench, Git, GitHub
